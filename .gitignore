@@ -1,0 +1,35 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+*.js.map
+
+# TypeScript compiled output (keep .ts, ignore .js)
+*.js
+!jest.config.js
+
+# Jest cache
+.jest-cache/
+coverage/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Environment
+.env
+.env.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# Project-specific exclusions
+指示書.md
+notebooklm/
